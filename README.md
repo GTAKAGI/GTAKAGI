@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm GTAKAGI 👋</h1>
-<p align="center"><strong>Silicon Photonics &nbsp; · &nbsp; Neuromorphic Computing</strong><br>Graduate student in Tokyo, Japan</p>
+<h1 align="center">Hi, I'm GAKU 👋</h1>
+<p align="center"><strong>Silicon Photonics &nbsp; · &nbsp; Neuromorphic Computing</strong><br>Ph.D candidate at Institute of Science Tokyo, Japan</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,git,vscode" alt="Python, PyTorch, Git and VS Code">
