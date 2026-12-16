@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm GAKU 👋</h1>
+<h1 align="center">Hi, I'm Joseph 👋</h1>
 <p align="center"><strong>Silicon Photonics &nbsp; · &nbsp; Neuromorphic Computing</strong><br>Ph.D candidate at Institute of Science Tokyo, Japan</p>
 
 <p align="center">
