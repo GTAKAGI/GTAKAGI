@@ -1,0 +1,18 @@
+<h1 align="center">Hi, I'm GTAKAGI 👋</h1>
+<p align="center"><strong>Silicon Photonics &nbsp; · &nbsp; Neuromorphic Computing</strong><br>Graduate student in Tokyo, Japan</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,git,vscode" alt="Python, PyTorch, Git and VS Code">
+</p>
+
+### 🔬 Research Interests
+
+- Silicon Photonics
+- Optical Spiking Neural Networks
+- Photonic Integrated Circuit Design
+
+<p align="center">
+  <img alt="Ansys Lumerical" src="https://img.shields.io/badge/Ansys-Lumerical-087E8B?style=flat-square">
+  <img alt="Layout with gdsfactory" src="https://img.shields.io/badge/Layout-gdsfactory-2563A6?style=flat-square">
+  <img alt="Spiking networks with snnTorch" src="https://img.shields.io/badge/SNN-snnTorch-6346A4?style=flat-square">
+</p>
