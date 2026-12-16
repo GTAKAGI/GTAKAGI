@@ -16,3 +16,9 @@
   <img alt="Layout with gdsfactory" src="https://img.shields.io/badge/Layout-gdsfactory-2563A6?style=flat-square">
   <img alt="Spiking networks with snnTorch" src="https://img.shields.io/badge/SNN-snnTorch-6346A4?style=flat-square">
 </p>
+
+## GitHub Readme Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=GTAKAGI&amp;show_icons=true&amp;theme=transparent&amp;hide_rank=true&amp;hide_title=true" alt="GTAKAGI's GitHub statistics">
+</p>
