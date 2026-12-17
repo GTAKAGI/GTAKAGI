@@ -8,9 +8,9 @@
 ### 🔬 Research Interests
 
 - Silicon Photonics
-- Optical Spiking Neural Networks
 - Photonic Integrated Circuit Design
-
+- Photonic brain-inspired computing
+- Integrated lasers
 <p align="center">
   <img alt="Ansys Lumerical" src="https://img.shields.io/badge/Ansys-Lumerical-087E8B?style=flat-square">
   <img alt="Layout with gdsfactory" src="https://img.shields.io/badge/Layout-gdsfactory-2563A6?style=flat-square">
